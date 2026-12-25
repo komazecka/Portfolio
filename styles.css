@@ -232,3 +232,11 @@ footer {
     max-width: 90%;
   }
 }
+.project-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 8px;
+}
+
